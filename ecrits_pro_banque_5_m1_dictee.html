@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dictée n° 5 — Vingt phrases du quotidien bancaire — Écrits professionnels 5 · banque et assurance</title>
+<style>
+
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
+
+.champ{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:11px 0;
+ padding:11px 13px;background:#FCF9FB;border:1px solid var(--filet);border-radius:9px}
+.champ .lb{flex:1 1 340px;font-size:15px}
+.champ .pts{font-size:12px;color:var(--gris-moyen);white-space:nowrap}
+input.num,select.ch{font-family:inherit;font-size:15px;padding:9px 12px;border:1.5px solid var(--filet);
+ border-radius:8px;background:#fff;color:var(--gris);min-width:210px}
+input.num{min-width:150px;text-align:right;font-variant-numeric:tabular-nums}
+input.num:focus,select.ch:focus{outline:none;border-color:var(--prune)}
+input.num:disabled,select.ch:disabled{background:#F1EBEF;color:var(--gris-moyen);cursor:not-allowed}
+.champ.just{border-color:#BFE0CC;background:#F3FAF5}
+.champ.faux{border-color:#EFC9C9;background:#FDF5F5}
+.verdict{font-weight:800;font-size:13px;white-space:nowrap}
+.verdict.ok{color:var(--ok)}.verdict.ko{color:var(--ko)}
+.btn{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;border:0;
+ padding:12px 22px;border-radius:8px;font-family:inherit;font-weight:800;font-size:15px;cursor:pointer}
+.btn:hover{background:var(--prune-fonce)}
+.btn:disabled{background:#C9B7C3;cursor:not-allowed}
+.btn.sec{background:#fff;color:var(--prune-fonce);border:1.5px solid var(--filet)}
+.btn.sec:hover{background:var(--prune-clair)}
+.barre{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:16px}
+.fige{display:inline-block;font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:800;
+ color:var(--prune-fonce);background:var(--prune-clair);padding:6px 11px;border-radius:20px}
+.corr{display:none;margin-top:16px}.corr.on{display:block}
+.score{display:flex;flex-wrap:wrap;gap:18px;align-items:baseline;
+ background:var(--prune-fonce);color:#fff;border-radius:10px;padding:18px 22px;margin:18px 0}
+.score .gros{font-family:Georgia,serif;font-size:32px;font-weight:700;color:#fff}
+.score .lib{font-size:14px;color:#EAD3E3}
+.opt{display:block;background:#fff;border:1.5px solid var(--filet);border-radius:9px;
+ padding:11px 14px;margin:8px 0;font-size:15px;cursor:pointer}
+.opt:hover{border-color:var(--accent)}
+.opt input{margin-right:10px}
+.opt.sel{border-color:var(--prune);background:var(--prune-clair)}
+.opt.bonne{border-color:var(--ok);background:#F3FAF5}
+.opt.mauvaise{border-color:var(--ko);background:#FDF5F5}
+.opt.verrou{cursor:not-allowed}
+.qbloc{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:18px 20px;margin:16px 0}
+.qnum{font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;font-weight:800;color:var(--accent)}
+.qth{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;font-weight:800;
+ color:var(--prune-fonce);background:var(--prune-clair);padding:4px 9px;border-radius:20px;margin-left:8px}
+.qen{font-size:16.5px;font-weight:700;color:var(--vert);margin:8px 0 4px}
+.multi{font-size:12.5px;color:var(--gris-moyen);font-style:italic;margin-bottom:6px}
+.prog{height:8px;background:var(--filet);border-radius:20px;overflow:hidden;margin:14px 0 4px}
+.prog i{display:block;height:100%;background:var(--prune);width:0;transition:width .25s}
+.sticky{position:sticky;bottom:0;background:var(--creme);padding:12px 0;border-top:1px solid var(--filet)}
+@media print{.btn,.sticky{display:none}}
+
+
+.phrase{flex:1 1 360px;font-size:15.5px}
+.phrase .trou{display:inline-block;min-width:70px;border-bottom:2px dotted var(--accent);text-align:center;color:var(--accent);font-weight:800}
+select.ch{min-width:170px}
+
+textarea.redac{width:100%;font-family:inherit;font-size:15.5px;line-height:1.7;padding:12px 14px;border:1.5px solid var(--filet);border-radius:9px;background:#fff;color:var(--gris);resize:vertical}
+textarea.redac:focus{outline:none;border-color:var(--prune)}
+textarea.redac:disabled{background:#F1EBEF;color:var(--gris-moyen)}
+audio{width:100%;margin:10px 0}
+.diff{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 16px;font-size:15.5px;line-height:1.9}
+.diff .ko{background:#FDECEC;border-bottom:2px solid var(--ko);border-radius:3px;padding:0 2px}
+.diff .ko small{color:var(--ok);font-weight:800;margin-left:3px}
+.diff .manque{color:var(--ko);font-weight:800}
+.audio-ko{display:none}.audio-ko.on{display:block}
+
+#voile{position:fixed;inset:0;background:rgba(94,19,73,.93);z-index:99;display:flex;align-items:center;justify-content:center;padding:20px}
+#voile .ident{background:var(--creme);border-radius:14px;padding:26px 28px;max-width:520px;width:100%}
+#voile .lb{display:block;font-weight:800;font-size:14px;margin:10px 0 4px;color:var(--prune-fonce)}
+#voile input{width:100%;font:inherit;padding:9px 12px;border:1.5px solid var(--filet);border-radius:8px}
+#voile .err{color:var(--ko);font-weight:700;font-size:14px;margin-left:10px}
+#blocDepot{display:none}#blocDepot.on{display:block}
+#blocDepot .btn[disabled]{opacity:.45;cursor:not-allowed}
+@media print{#voile,#blocDepot{display:none}}
+
+#depot .depot-f{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0 4px}
+#depot .depot-f label{display:flex;flex-direction:column;font-size:13px;font-weight:700;color:var(--prune-fonce,#5E1349);flex:1 1 200px}
+#depot .depot-f input{margin-top:4px;padding:10px 12px;border:1px solid #D9C7D3;border-radius:8px;font:inherit;font-size:15px;font-weight:400;color:#3C3C3C;background:#fff}
+#depot .depot-b{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:12px 0 6px}
+#depot .depot-b button{display:inline-flex;align-items:center;gap:8px;background:var(--prune,#8C1E70);color:#fff;border:0;padding:12px 22px;border-radius:8px;font:inherit;font-weight:800;font-size:15px;cursor:pointer}
+#depot .depot-b button:hover{background:var(--prune-fonce,#5E1349)}
+#depot #pdfErr{color:var(--ko,#B23B3B);font-weight:700;font-size:14px}
+#depot #pdfOk{color:var(--ok,#2F7A4F);font-weight:700;font-size:14px}
+#depot .aide{font-size:12.5px;color:var(--gris-moyen,#8A7A85);margin:6px 0 0}
+#depot .aide a{color:var(--prune,#8C1E70)}
+</style>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script></head>
+<body>
+<header class="bandeau"><div class="wrap">
+ <div class="chapitre">Écrits professionnels 5 · banque et assurance <span>/</span> Module 1</div><h1>Dictée n° 5 — Vingt phrases du quotidien bancaire</h1><p class="sous">Vingt phrases à écrire, sans synthèse</p>
+</div></header>
+<div class="wrap">
+
+<div class="carte" id="intro360">
+<div class="enc"><span class="t">CE QUE VOUS ALLEZ FAIRE</span>Aujourd'hui, la dictée n'est pas un texte mais <b>vingt phrases</b> : il n'y a donc pas de synthèse à rédiger. Écoutez chaque phrase et écrivez-la dans le cadre, en allant à la ligne après chacune ; vous pouvez mettre en pause et réécouter. À la validation, votre texte est figé et comparé mot à mot au texte exact. Votre copie se télécharge à la fin, en PDF, et se dépose dans 360Learning.</div>
+<div class="enc ci"><span class="t">CONSEIL</span>Chaque phrase est annoncée par son numéro, puis lue deux fois. Pendant la dictée, soyez attentif aux participes passés (avec avoir, avec être, verbes pronominaux), à « ci-joint » et au subjonctif. Relisez-vous phrase par phrase avant de valider.</div>
+</div>
+
+<div class="carte" id="introLms" style="display:none">
+<div class="enc"><span class="t">LA DICTÉE</span>Écoutez le texte et écrivez-le dans la zone de réponse du parcours. Vous pouvez mettre en pause et réécouter. Aucun correcteur ne vous aide : relisez-vous. La dictée est notée sur 20 points ; chaque faute retire un point.</div>
+</div>
+<div class="carte" id="consignes">
+<div class="enc ci"><span class="t">AVANT D'ÉCRIRE</span>Ne numérotez pas les phrases et allez à la ligne après chacune. La voix annonce le numéro de la phrase : ne l'écrivez pas. Écrivez les nombres <b>en lettres</b>, sauf la date : <b>1er octobre</b>.</div>
+</div>
+
+<div id="zoneDictee">
+<h2><span class="num">1 ·</span>La dictée</h2>
+<div class="carte">
+<audio id="audio" controls preload="metadata" controlsList="nodownload"><source src="ecrits_pro_banque_5_m1_dictee.mp4" type="audio/mp4"></audio>
+<div class="enc al audio-ko" id="audioKo"><span class="t">FICHIER AUDIO INTROUVABLE</span>Le fichier <code>ecrits_pro_banque_5_m1_dictee.mp4</code> doit se trouver dans le même dossier que cette page. Prévenez votre formateur.</div>
+<div id="saisie360">
+<textarea class="redac" id="saisie" rows="10" spellcheck="false" autocomplete="off" placeholder="Écrivez la dictée ici…"></textarea>
+<div class="barre"><button class="btn" id="valD">Valider ma dictée</button><span id="figeD"></span></div>
+<div class="corr" id="corrD"></div>
+</div>
+</div>
+</div>
+
+<div class="carte" id="texteRef" style="display:none">
+<div class="enc"><span class="t">LE TEXTE À RÉSUMER</span><span id="texteRefT"></span></div>
+<div class="situ">Pas de synthèse pour cette dictée. Rédigez votre synthèse dans la zone de réponse du parcours.</div>
+</div>
+
+<div id="zoneSynth" style="display:none">
+<h2><span class="num">2 ·</span>La synthèse</h2>
+<div class="carte">
+<div class="situ">Pas de synthèse pour cette dictée.</div>
+<textarea class="redac" id="synth" rows="8" spellcheck="false" placeholder="Votre synthèse…"></textarea>
+<p class="cpt" id="cptS" style="font-size:13px;color:var(--gris-moyen)">0 mot · de 80 à 100 mots</p>
+<div class="barre"><button class="btn" id="valS">Valider ma synthèse</button><span id="figeS"></span></div>
+<div class="corr" id="corrS"></div>
+</div>
+</div>
+
+<div id="blocDepot">
+<h2><span class="num">2 ·</span>Déposer votre copie</h2>
+<div class="carte">
+<div class="enc"><span class="t">DERNIÈRE ÉTAPE</span>Téléchargez votre copie en PDF : elle contient votre dictée et les écarts relevés, telle que vous l'avez validée. <b>Déposez ensuite ce PDF dans l'activité de dépôt qui suit cette page dans votre parcours 360Learning</b> : votre formateur validera votre note de dictée. Une seule copie est attendue : la dictée ne se fait qu'une fois.</div>
+<div class="barre"><button class="btn" id="telCopie">⬇ Télécharger ma copie (PDF)</button><span id="copieOk"></span></div>
+</div>
+</div>
+
+
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</div>
+<script>
+/* ---------- PDF à déposer dans 360Learning (jsPDF 2.5.1) ----------
+   Module commun à toutes les activités du DA : bandeau prune, identité,
+   score, titres, paragraphes, tableaux, blocs de correction, pied de page
+   TMK et numérotation. Le texte passe par txt() : balises retirées et
+   caractères hors WinAnsi remplacés, sans quoi jsPDF les rend en charabia. */
+const PDFTMK = (function(){
+ const C = {prune:[94,19,73], rose:[199,123,170], pale:[244,230,238], filet:[232,220,229],
+            texte:[60,60,60], gris:[138,122,133], ok:[47,122,79], ko:[178,59,59], moyen:[176,120,20]};
+ const W = new Set('€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ');
+ const REMPL = {'①':'1)','②':'2)','③':'3)','④':'4)','⑤':'5)','⑥':'6)','→':'->','≤':'<=','≥':'>=',
+   '✓':'','✔':'','✗':'','✘':'','◐':'','↻':'','⬇':'',' ':' ',' ':' ',' ':' ','‑':'-','‐':'-'};
+ function txt(s){
+  if(s===null||s===undefined) return '';
+  const d = document.createElement('div');
+  d.innerHTML = String(s).replace(/<br\s*\/?>/gi,'\n').replace(/<\/(p|li|div)>/gi,'\n');
+  let t = d.textContent;
+  t = [...t].map(c => c in REMPL ? REMPL[c] : c).join('');
+  t = [...t].filter(c => { const k = c.charCodeAt(0); return c==='\n' || (k>=32 && k<256) || W.has(c); }).join('');
+  return t.replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').replace(/ {2,}/g,' ').trim();
+ }
+ function dispo(){ return !!(window.jspdf && window.jspdf.jsPDF); }
+
+ function creer(o){
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF({unit:'mm', format:'a4'});
+  const PW = doc.internal.pageSize.getWidth(), PH = doc.internal.pageSize.getHeight();
+  const M = 15, LARG = PW - 2*M, BAS = PH - 18;
+  let y = 0;
+  const couleur = (c)=>doc.setTextColor(c[0],c[1],c[2]);
+  const fond = (c)=>doc.setFillColor(c[0],c[1],c[2]);
+  const trait = (c)=>doc.setDrawColor(c[0],c[1],c[2]);
+  const place = (h)=>{ if(y + h > BAS){ doc.addPage(); y = M; return true; } return false; };
+  const lignes = (s, l, taille, style)=>{ doc.setFont('helvetica', style||'normal'); doc.setFontSize(taille); return doc.splitTextToSize(txt(s), l); };
+  const LH = (taille)=>taille*0.42;
+
+  // ---- bandeau
+  const d = o.date || new Date();
+  const dd = d.toLocaleDateString('fr-FR') + ' à ' + d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
+  const tl = lignes(o.titre, LARG, 15, 'bold');
+  const hb = 20 + tl.length*6.3 + (o.sous ? 5 : 0);
+  fond(C.prune); doc.rect(0,0,PW,hb,'F'); fond(C.rose); doc.rect(0,hb,PW,1.4,'F');
+  doc.setFont('helvetica','bold'); doc.setFontSize(8.5); doc.setTextColor(234,211,227);
+  doc.text(txt(o.bandeau).toUpperCase(), M, 10);
+  doc.setFontSize(15); doc.setTextColor(255,255,255); doc.text(tl, M, 18);
+  if(o.sous){ doc.setFont('helvetica','normal'); doc.setFontSize(9.5); doc.setTextColor(234,211,227); doc.text(txt(o.sous), M, 18 + tl.length*6.3); }
+  y = hb + 7;
+
+  // ---- identité
+  fond(C.pale); doc.roundedRect(M, y, LARG, 17, 2, 2, 'F');
+  doc.setFont('helvetica','bold'); doc.setFontSize(8); couleur(C.prune); doc.text('STAGIAIRE', M+4, y+5.5);
+  doc.setFontSize(12); couleur(C.texte); doc.text(txt(o.stagiaire || 'Non renseigné'), M+4, y+12);
+  doc.setFont('helvetica','normal'); doc.setFontSize(8.5); couleur(C.gris);
+  doc.text('Réalisé le ' + dd, PW-M-4, y+12, {align:'right'});
+  y += 23;
+
+  const api = {
+   doc, txt,
+   score(gros, lib, etat){
+    place(22);
+    fond(etat==='ko' ? C.ko : (etat==='moyen' ? C.moyen : (etat==='ok' ? C.ok : C.prune)));
+    doc.roundedRect(M, y, LARG, 18, 2, 2, 'F');
+    doc.setFont('helvetica','bold'); doc.setFontSize(19); doc.setTextColor(255,255,255); doc.text(txt(gros), M+5, y+12);
+    doc.setFont('helvetica','normal'); doc.setFontSize(10);
+    const l = doc.splitTextToSize(txt(lib), LARG-60); doc.text(l, PW-M-5, y+ (l.length>1 ? 8 : 11), {align:'right'});
+    y += 24; return api;
+   },
+   h(titre){
+    place(16);
+    y += 2; doc.setFont('helvetica','bold'); doc.setFontSize(12.5); couleur(C.prune); doc.text(txt(titre), M, y+4);
+    trait(C.filet); doc.setLineWidth(0.5); doc.line(M, y+6.5, PW-M, y+6.5);
+    y += 11; return api;
+   },
+   p(s, opt){
+    opt = opt||{}; const t = opt.taille||10;
+    const l = lignes(s, LARG - (opt.retrait||0), t, opt.style);
+    couleur(opt.couleur||C.texte);
+    for(const x of l){ place(LH(t)+1); doc.text(x, M+(opt.retrait||0), y+LH(t)); y += LH(t)+0.9; }
+    y += opt.apres===undefined ? 2.5 : opt.apres; return api;
+   },
+   encadre(titre, s, etat){
+    const coul = etat==='ko' ? C.ko : (etat==='moyen' ? C.moyen : (etat==='ok' ? C.ok : C.rose));
+    const l = lignes(s, LARG-10, 9.8);
+    const h = 9 + l.length*(LH(9.8)+0.9) + 3;
+    place(Math.min(h, 60));
+    if(y + h > BAS){ // trop long pour une page : on l'écrit en paragraphes
+      api.p(titre, {style:'bold', taille:9, couleur:coul, apres:1}); return api.p(s);
+    }
+    fond([252,249,251]); doc.rect(M, y, LARG, h, 'F'); fond(coul); doc.rect(M, y, 1.6, h, 'F');
+    doc.setFont('helvetica','bold'); doc.setFontSize(8.5); couleur(coul); doc.text(txt(titre).toUpperCase(), M+5, y+5.5);
+    doc.setFont('helvetica','normal'); doc.setFontSize(9.8); couleur(C.texte);
+    doc.text(l, M+5, y+10.5, {lineHeightFactor:1.25});
+    y += h + 4; return api;
+   },
+   /* tableau : head = ['A','B'], rows = [[..],[..]], largeurs en fractions, etats facultatifs par ligne */
+   table(head, rows, fr, etats){
+    const larg = fr.map(f=>f*LARG), pad = 1.8, t = 8.8, lh = LH(t)+0.6;
+    const entete = ()=>{
+      const hl = head.map((h,i)=>lignes(h, larg[i]-2*pad, t, 'bold'));
+      const hh = Math.max(...hl.map(l=>l.length))*lh + 2*pad;
+      fond(C.pale); doc.rect(M, y, LARG, hh, 'F'); couleur(C.prune); doc.setFont('helvetica','bold'); doc.setFontSize(t);
+      let x = M; hl.forEach((l,i)=>{ doc.text(l, x+pad, y+pad+lh-0.8); x += larg[i]; });
+      y += hh;
+    };
+    place(20); entete();
+    rows.forEach((r,k)=>{
+      const cl = r.map((c,i)=>lignes(c, larg[i]-2*pad, t, i===0?'bold':'normal'));
+      const hr = Math.max(...cl.map(l=>l.length))*lh + 2*pad;
+      if(place(hr)) entete();
+      if(k%2===1){ fond([252,249,251]); doc.rect(M, y, LARG, hr, 'F'); }
+      let x = M;
+      cl.forEach((l,i)=>{
+        const e = etats && etats[k] && i===r.length-1 ? etats[k] : null;
+        couleur(e==='ok' ? C.ok : e==='ko' ? C.ko : e==='moyen' ? C.moyen : C.texte);
+        doc.setFont('helvetica', (i===0 || e) ? 'bold' : 'normal'); doc.setFontSize(t);
+        doc.text(l, x+pad, y+pad+lh-0.8); x += larg[i];
+      });
+      trait(C.filet); doc.setLineWidth(0.2); doc.line(M, y+hr, PW-M, y+hr);
+      y += hr;
+    });
+    y += 5; return api;
+   },
+   /* bloc de correction : barre verte ou rouge, titre, lignes de texte */
+   bloc(titre, items, etat){
+    const coul = etat==='ko' ? C.ko : (etat==='ok' ? C.ok : C.rose);
+    const parts = items.filter(x=>x).map(x=>typeof x==='string' ? {s:x} : x);
+    const tl = lignes(titre, LARG-8, 9.6, 'bold');
+    const pl = parts.map(p=>({l:lignes(p.s, LARG-8, 9.2, p.style), p}));
+    const h = 4 + tl.length*(LH(9.6)+0.8) + pl.reduce((s,x)=>s + x.l.length*(LH(9.2)+0.8) + 1.2, 0) + 2;
+    if(h < BAS - M) place(h);
+    const y0 = y, p0 = doc.internal.getCurrentPageInfo().pageNumber;
+    y += 4;
+    couleur(etat==='ko' ? C.ko : C.prune); doc.setFont('helvetica','bold'); doc.setFontSize(9.6);
+    for(const x of tl){ place(5); doc.text(x, M+5, y+LH(9.6)-0.6); y += LH(9.6)+0.8; }
+    pl.forEach(({l,p})=>{
+      doc.setFont('helvetica', p.style||'normal'); doc.setFontSize(9.2); couleur(p.couleur ? C[p.couleur] : C.texte);
+      for(const x of l){ if(place(5)) {} doc.text(x, M+5, y+LH(9.2)-0.6); y += LH(9.2)+0.8; }
+      y += 1.2;
+    });
+    if(doc.internal.getCurrentPageInfo().pageNumber === p0){
+      fond(coul); doc.rect(M, y0+1, 1.5, y-y0, 'F');
+    }
+    y += 4; return api;
+   },
+   espace(h){ y += h; return api; },
+   finir(){
+    const n = doc.internal.getNumberOfPages();
+    for(let i=1;i<=n;i++){
+      doc.setPage(i); doc.setFont('helvetica','normal'); doc.setFontSize(8); couleur(C.gris);
+      doc.text('TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A', PW/2, PH-8, {align:'center'});
+      doc.text(i + ' / ' + n, PW-M, PH-8, {align:'right'});
+    }
+    return api;
+   },
+   enregistrer(nom){
+    api.finir();
+    try { doc.save(nom); } catch(e) { window.open(doc.output('bloburl'), '_blank'); }
+    return api;
+   },
+   ouvrir(){ api.finir(); window.open(doc.output('bloburl'), '_blank'); return api; }
+  };
+  return api;
+ }
+ function nomFichier(prefixe, stagiaire){
+  const n = (stagiaire||'').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_|_$/g,'');
+  return prefixe + (n ? '_' + n : '') + '_' + new Date().toISOString().slice(0,10) + '.pdf';
+ }
+ /* Branche le bloc « PDF à déposer » de la page : champs nom/prénom, bouton, secours.
+    o.identite() renvoie le nom déjà connu (QCM avec écran d'identité) ou null ;
+    o.construire(stagiaire) renvoie l'objet PDF prêt ; o.prefixe nomme le fichier. */
+ function lms(){ const p = new URLSearchParams(location.search); return p.get('lms')==='1' || p.get('contexte')==='lms'; }
+ function brancher(o){
+  const racine = document.getElementById('depot'); if(!racine) return {rafraichir(){}};
+  if(lms()) document.querySelectorAll('.depot360').forEach(e=>e.style.display='none');
+  const champs = document.getElementById('pdfChamps');
+  const connu = ()=> o.identite ? o.identite() : null;
+  const rafraichir = ()=>{ if(champs) champs.style.display = connu() ? 'none' : ''; };
+  rafraichir();
+  const err = document.getElementById('pdfErr');
+  const qui = ()=>{
+    if(connu()) return connu();
+    const n = document.getElementById('pdfNom').value.trim(), p = document.getElementById('pdfPrenom').value.trim();
+    if(n.length<2 || p.length<2){ if(lms() && !n && !p) return ''; err.textContent = 'Indiquez votre nom et votre prénom : ils figurent sur le PDF que vous déposez.'; return null; }
+    return p + ' ' + n.toUpperCase();
+  };
+  const faire = (ouvrir)=>{
+    err.textContent = '';
+    if(!dispo()){ err.textContent = "Le module PDF n'a pas pu se charger. Vérifiez votre connexion, puis rechargez la page."; return; }
+    const s = qui(); if(s===null) return;
+    const pdf = o.construire(s);
+    if(ouvrir) pdf.ouvrir(); else pdf.enregistrer(nomFichier(o.prefixe, s));
+    document.getElementById('pdfOk').textContent = 'PDF généré. ' + (lms() ? '' : 'Déposez-le maintenant dans 360Learning.');
+  };
+  document.getElementById('pdfBtn').addEventListener('click', ()=>faire(false));
+  document.getElementById('pdfOuvrir').addEventListener('click', e=>{ e.preventDefault(); faire(true); });
+
+  return {rafraichir};
+ }
+ return {creer, txt, dispo, nomFichier, brancher, lms};
+})();
+
+
+['paste','drop'].forEach(ev=>document.addEventListener(ev,e=>{ if(e.target.tagName==='TEXTAREA') e.preventDefault(); }));
+const TEXTE = "La confiance créée lors d'un rendez-vous est une valeur ajoutée. Les conditions tarifaires ont évolué : elles ont été revues pour mieux protéger les données des clients. Je vous invite à activer votre espace client et à profiter pleinement de ses nouvelles fonctionnalités. Vous pouvez consulter vos relevés détaillés dans la rubrique consacrée à votre compte. Les justificatifs que vous m'avez transmis me permettent de compléter votre dossier de prêt. Récemment, une analyse de vos opérations a mis en évidence un écart entre vos dépenses prévues et les sommes réellement prélevées. Vous trouverez ci-joint trois exemplaires de votre offre de prêt. Je vous invite à nous retourner les deux premiers exemplaires signés, accompagnés des justificatifs demandés. Votre application, également accessible sur ordinateur, vous permettra de consulter et de télécharger vos relevés de compte. Les intérêts dus seront prélevés le 1er octobre. Vous trouverez ci-joint deux tableaux d'amortissement, qui détaillent les montants et les dates de vos échéances, ainsi que les coordonnées du compte sur lequel elles seront prélevées. Les plafonds de votre carte sont ajustés en fonction des dépenses constatées l'année précédente et vous sont communiqués dans un nouveau courrier. La cliente nous a informés de la perte de sa carte. Nous vous remercions pour la confiance que vous nous avez accordée. Nous nous sommes engagés à répondre à votre demande de prêt dans les deux jours. Les deux conseillères se sont téléphoné et ont échangé leurs dossiers. Tous les clients que j'ai rappelés ont ouvert un nouveau livret. Je vous remercie de nous retourner les formulaires ci-joints, dûment complétés. Il faut attendre quelques jours avant que les fonds soient débloqués. Vous pourrez convaincre la cliente, à condition qu'elle voie l'intérêt de cette épargne. Vous nous avez interrogés sur votre assurance emprunteur.";
+const MODELE = "";
+const POINTS = "<table><thead><tr><th>Passage</th><th>La règle</th></tr></thead><tbody><tr><td><b>créée · évolué · revues</b></td><td>Créée : participe employé seul, accord avec « la confiance » (féminin) : trois e. Ont évolué : avec avoir, sans COD, pas d'accord. Ont été revues : avec être, accord avec « elles ».</td></tr><tr><td><b>que vous m'avez transmis · que vous nous avez accordée · que j'ai rappelés · nous a informés · nous avez interrogés</b></td><td>Avec avoir, accord avec le COD placé avant : « que » (les justificatifs, la confiance, les clients) ou « nous ».</td></tr><tr><td><b>ci-joint trois exemplaires · les formulaires ci-joints</b></td><td>En tête de phrase, <b>ci-joint</b> est invariable (Ci-joint les documents). Devant un nom précédé d'un déterminant, il peut rester invariable ou s'accorder : ci-joint ou ci-joints trois exemplaires ; l'invariabilité est plus simple. Après le nom, il s'accorde : les formulaires <b>ci-joints</b>.</td></tr><tr><td><b>les intérêts dus · dûment</b></td><td>Le participe <b>dû</b> ne garde l'accent qu'au masculin singulier : dû, due, dus, dues. <b>Dûment</b> s'écrit aussi « dument » (orthographe rectifiée).</td></tr><tr><td><b>Nous nous sommes engagés · se sont téléphoné</b></td><td>S'engager : « se » est COD, accord avec le sujet. Se téléphoner : on téléphone <b>à</b> quelqu'un, « se » est COI : invariable.</td></tr><tr><td><b>avant que … soient débloqués · à condition qu'elle voie</b></td><td>Avant que et à condition que appellent le <b>subjonctif</b>. Substitution : à condition qu'elle <b>fasse</b> → qu'elle voie.</td></tr></tbody></table>";
+const GRILLE = "<ul></ul>";
+const audio = document.getElementById('audio');
+audio.addEventListener('error',()=>document.getElementById('audioKo').classList.add('on'),true);
+audio.querySelector('source').addEventListener('error',()=>document.getElementById('audioKo').classList.add('on'));
+
+function mots(s){ return s.replace(/[’]/g,"'").replace(/([.,;:!?«»()])/g,' $1 ').split(/\s+/).filter(Boolean); }
+function norm(w){ return w; }
+const VARIANTES = [["ses nouvelles", "ces nouvelles"], ["dûment", "dument"], ["ci-joint trois", "ci-joints trois"], ["ci-joint deux", "ci-joints deux"]];
+function adm(s){ VARIANTES.forEach(([ref,ad])=>{ s=s.split(ad).join(ref); }); return s; }
+// alignement mot à mot (distance d'édition)
+function aligner(a,b){
+ const n=a.length,m=b.length,D=[];
+ for(let i=0;i<=n;i++){D.push(new Array(m+1).fill(0));D[i][0]=i;}
+ for(let j=0;j<=m;j++)D[0][j]=j;
+ for(let i=1;i<=n;i++)for(let j=1;j<=m;j++)
+  D[i][j]=Math.min(D[i-1][j]+1,D[i][j-1]+1,D[i-1][j-1]+(a[i-1]===b[j-1]?0:1));
+ const out=[];let i=n,j=m;
+ while(i>0||j>0){
+  if(i>0&&j>0&&D[i][j]===D[i-1][j-1]+(a[i-1]===b[j-1]?0:1)){out.unshift([a[i-1],b[j-1]]);i--;j--;}
+  else if(j>0&&D[i][j]===D[i][j-1]+1){out.unshift([null,b[j-1]]);j--;}
+  else{out.unshift([a[i-1],null]);i--;}
+ }
+ return out;
+}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+document.getElementById('valD').addEventListener('click',()=>{
+ const t=document.getElementById('saisie');
+ if(t.value.trim().split(/\s+/).length<30){ alert("Écrivez la dictée en entier avant de valider."); return; }
+ const al=aligner(mots(adm(t.value)),mots(TEXTE));
+ let err=0;
+ const h=al.map(([x,y])=>{
+  if(x===y) return esc(y);
+  err++;
+  if(x===null) return '<span class="manque">['+esc(y)+']</span>';
+  if(y===null) return '<span class="ko"><s>'+esc(x)+'</s></span>';
+  return '<span class="ko">'+esc(x)+'<small>→ '+esc(y)+'</small></span>';
+ }).join(' ').replace(/ ([.,)])/g,'$1').replace(/\( /g,'(');
+ t.disabled=true;
+ const b=document.getElementById('valD'); b.textContent='Dictée validée'; b.disabled=true;
+ document.getElementById('figeD').innerHTML='<span class="fige">Réponse figée</span>';
+ const c=document.getElementById('corrD'); c.className='corr on';
+ c.innerHTML=`<div class="score"><span class="gros">${err}</span><span class="lib">${err>1?'écarts relevés':'écart relevé'} avec le texte exact (mots erronés, manquants ou en trop, ponctuation comprise)</span></div>
+ <div class="diff">${h}</div>
+ <p style="font-size:13px;color:var(--gris-moyen)">En rouge : votre mot, suivi de la forme attendue. Entre crochets : un mot oublié. Une majuscule ou une virgule comptent aussi.</p>
+ <div class="enc"><span class="t">LES POINTS DE LANGUE DE CETTE DICTÉE</span>${POINTS}</div>`;
+});
+document.getElementById('synth').addEventListener('input',e=>{ const nm=(e.target.value.match(/[A-Za-zÀ-ÿœŒ0-9][A-Za-zÀ-ÿœŒ0-9'’-]*/g)||[]).length; document.getElementById('cptS').textContent=nm+(nm>1?' mots':' mot')+' · de 0 à 0 mots'; });
+document.getElementById('valS').addEventListener('click',()=>{
+ const t=document.getElementById('synth');
+ const nm=(t.value.match(/[A-Za-zÀ-ÿœŒ0-9][A-Za-zÀ-ÿœŒ0-9'’-]*/g)||[]).length; if(nm<-10){ document.getElementById('cptS').textContent=nm+' mots · rédigez au moins 0 mots avant de valider'; return; }
+ t.disabled=true;
+ const b=document.getElementById('valS'); b.textContent='Synthèse validée'; b.disabled=true;
+ document.getElementById('figeS').innerHTML='<span class="fige">Réponse figée</span>';
+ const c=document.getElementById('corrS'); c.className='corr on';
+ c.innerHTML=`<div class="enc"><span class="t">UNE SYNTHÈSE MODÈLE</span>${esc(MODELE)}</div>
+ <div class="enc ci"><span class="t">VÉRIFIEZ VOTRE SYNTHÈSE POINT PAR POINT</span>${GRILLE}</div>`;
+});
+
+/* Dans le LMS (?lms=1), la saisie se fait dans le parcours : la page ne garde que l'écoute.
+   Avec &vue=texte, elle affiche le texte de référence pour l'étape de synthèse. */
+(function(){
+ const p=new URLSearchParams(location.search);
+ if(p.get('lms')!=='1') return;
+ ['intro360','saisie360','zoneSynth'].forEach(id=>document.getElementById(id).style.display='none');
+ if(p.get('vue')==='texte'){
+  ['zoneDictee','consignes'].forEach(id=>document.getElementById(id).style.display='none');
+  document.getElementById('texteRefT').textContent=TEXTE;
+  document.getElementById('texteRef').style.display='block';
+  audio.pause();
+ } else document.getElementById('introLms').style.display='block';
+})();
+
+/* ---------- dépôt de la copie (360Learning) ----------
+   Écran d'identité à l'ouverture, puis copie HTML téléchargeable quand la dictée et la synthèse
+   sont validées. Dans le LMS (?lms=1), rien de tout cela : la saisie passe par le parcours. */
+const IDENT={nom:'',prenom:''};
+const CODE_COPIE="ecrits_pro_banque_5", BANDEAU_COPIE="Écrits professionnels 5 · banque et assurance / Module 1";
+let NUM_ESSAI=1;
+(function(){
+ const p=new URLSearchParams(location.search);
+ if(p.get('lms')==='1') return;
+ try{ const k='essais_'+CODE_COPIE; NUM_ESSAI=(parseInt(localStorage.getItem(k)||'0',10)||0)+1; localStorage.setItem(k,String(NUM_ESSAI)); }catch(e){}
+ const v=document.createElement('div'); v.id='voile';
+ v.innerHTML=`<div class="ident"><div class="enc" style="margin:0 0 12px"><span class="t">AVANT DE COMMENCER</span>Votre nom et votre prénom figureront sur la copie que vous déposerez à la fin.</div>
+  <label class="lb" for="idNom">Nom</label><input id="idNom" autocomplete="family-name">
+  <label class="lb" for="idPrenom">Prénom</label><input id="idPrenom" autocomplete="given-name">
+  <div class="barre"><button class="btn" id="idOk">Commencer</button><span class="err" id="idErr"></span></div></div>`;
+ document.body.appendChild(v);
+ const ok=()=>{ const n=idNom.value.trim(), pr=idPrenom.value.trim();
+  if(n.length<2||pr.length<2){ idErr.textContent='Renseignez votre nom et votre prénom.'; return; }
+  IDENT.nom=n; IDENT.prenom=pr; v.remove(); };
+ document.getElementById('idOk').addEventListener('click',ok);
+ v.addEventListener('keydown',e=>{ if(e.key==='Enter') ok(); });
+ document.getElementById('idNom').focus();
+ const bloc=document.getElementById('blocDepot');
+ const maj=()=>{ if(document.getElementById('valD').disabled) bloc.classList.add('on'); };
+ document.getElementById('valD').addEventListener('click',()=>setTimeout(maj,0));
+ document.getElementById('valS').addEventListener('click',()=>setTimeout(maj,0));
+ document.getElementById('telCopie').addEventListener('click',telechargerCopie);
+})();
+function telechargerCopie(){
+ if(!PDFTMK.dispo()){ document.getElementById('copieOk').textContent="Le module PDF n'a pas pu se charger : vérifiez votre connexion, puis rechargez la page."; return; }
+ const saisie=document.getElementById('saisie').value, synth=document.getElementById('synth').value;
+ const al=aligner(mots(adm(saisie)),mots(TEXTE)); let err=0;
+ const ecarts=[];
+ al.forEach(([x,y])=>{ if(x===y) return; err++; ecarts.push([x===null?'(oublié)':x, y===null?'(en trop)':y]); });
+ const note=Math.max(0,20-err);
+ const nm=(synth.match(/[A-Za-zÀ-ÿœŒ0-9][A-Za-zÀ-ÿœŒ0-9'’-]*/g)||[]).length;
+ const stag=(IDENT.prenom+' '+IDENT.nom.toUpperCase()).trim();
+ const P=PDFTMK.creer({bandeau:BANDEAU_COPIE, titre:'Copie — Dictée n° 5 — Vingt phrases du quotidien bancaire', sous:'Dictée de vingt phrases · copie n° '+NUM_ESSAI+' sur ce poste', stagiaire:stag});
+ P.score(err+(err>1?' écarts':' écart'), 'Note indicative : '+note+' / 20 (1 point par écart). La note définitive est fixée par le formateur.', err<=3?'ok':err<=8?'moyen':'ko');
+ P.h('1 · La dictée, telle que vous l\'avez écrite');
+ P.bloc('Texte écrit', saisie.split(/\n/).map(l=>l.trim()?l:' '));
+ P.h('Les écarts avec le texte exact');
+ if(ecarts.length) P.table(['Vous avez écrit','Forme attendue'], ecarts, [.5,.5], ecarts.map(()=>'ko')); else P.p('Aucun écart : la dictée est parfaite.');
+ P.enregistrer(PDFTMK.nomFichier('Copie_dictee_EP5', stag));
+ document.getElementById('copieOk').innerHTML='<span class="fige">Copie téléchargée — pensez à la déposer</span>';
+}
+</script>
+</body></html>
